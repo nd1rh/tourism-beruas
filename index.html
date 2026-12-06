@@ -5,62 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Laman utama dan arkib sejarah penuh Beruas, Perak.">
-    <title>Beruas - Bandar Bersejarah</title>
+    <title>Beruas</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap"
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="container navbar">
-            <a href="index.html" class="brand">
-                Beruas
-                <small data-ms="Bandar Bersejarah" data-en="Historic Town">Bandar Bersejarah</small>
-            </a>
-
-            <div class="nav-actions">
-                <div class="lang-switch" role="group" aria-label="Language Selector">
-                    <button class="lang-btn active-lang" id="btn-ms" type="button">BM</button>
-                    <button class="lang-btn" id="btn-en" type="button">EN</button>
-                </div>
-
-                <button class="menu-btn" id="menu-button" aria-expanded="false" aria-label="Buka navigasi">
-                    ☰ Menu
-                </button>
-            </div>
-
-            <nav class="nav-links" id="nav-links">
-                <a href="index.html" class="active" data-ms="Laman Utama" data-en="Home">Laman Utama</a>
-                <a href="teroka.html" data-ms="Teroka" data-en="Explore">Teroka</a>
-                <a href="kemudahan.html" data-ms="Kemudahan" data-en="Facilities">Kemudahan</a>
-                <a href="#hubungi-kami" data-ms="Hubungi Kami" data-en="Contact Us">Hubungi Kami</a>
-            </nav>
-        </div>
-    </header>
+    <div id="header-placeholder"></div>
 
     <main>
-        <!-- HERO -->
         <section class="hero" id="laman-utama">
             <div class="container">
                 <div class="hero-content">
-                    <p class="eyebrow" style="color: #e2d3b4;" data-ms="Selamat Datang ke Beruas, Perak"
-                        data-en="Welcome to Beruas, Perak">Selamat Datang ke Beruas, Perak</p>
+                    <p class="eyebrow" data-ms="Selamat Datang ke Beruas, Perak" data-en="Welcome to Beruas, Perak">
+                        Selamat Datang ke Beruas, Perak
+                    </p>
                     <h1 data-ms="Menelusuri Warisan Purba Beruas" data-en="Tracing the Ancient Heritage of Beruas">
-                        Menelusuri Warisan Purba Beruas</h1>
+                        Menelusuri Warisan Purba Beruas
+                    </h1>
                 </div>
             </div>
         </section>
 
-        <!-- SEJARAH PENUH -->
         <section class="section" id="sejarah">
             <div class="container">
                 <article class="history-article">
-
                     <p class="eyebrow" data-ms="Dokumentasi Warisan" data-en="Heritage Documentation">Dokumentasi
                         Warisan</p>
                     <h2 data-ms="Sejarah Pekan Beruas" data-en="History of Beruas Town">Sejarah Pekan Beruas</h2>
@@ -147,7 +121,7 @@
                         Dinding. Antara bahan yang ditemui termasuk:
                     </p>
 
-                    <ul style="margin-left: 20px; color: var(--text-muted); margin-bottom: 20px;">
+                    <ul class="clean-list">
                         <li data-ms="Meriam lama" data-en="Old cannons">Meriam lama</li>
                         <li data-ms="Mata wang dan barangan logam" data-en="Coinage and metal goods">Mata wang dan
                             barangan logam</li>
@@ -231,17 +205,16 @@
                         <li>
                             <a href="http://tourismmanjung.blogspot.com/2018/10/muzium-beruas-bukti-kewujudankerajaan.html"
                                 target="_blank" rel="noopener noreferrer"
-                                data-ms="Tourism Manjung - Artikel Muzium Beruas: Bukti Kewujudan Kerajaan Gangga Negara"
-                                data-en="Tourism Manjung - Article: Beruas Museum - Evidence of Gangga Negara Kingdom">
-                                Tourism Manjung - Artikel Muzium Beruas: Bukti Kewujudan Kerajaan Gangga Negara
+                                data-ms="Tourism Manjung – Muzium Beruas &amp; Gangga Negara"
+                                data-en="Tourism Manjung – Beruas Museum &amp; Gangga Negara">
+                                Tourism Manjung – Muzium Beruas &amp; Gangga Negara
                             </a>
                         </li>
                         <li>
                             <a href="https://tourismmanjung.blogspot.com/2018/07/pekan-beruas.html" target="_blank"
-                                rel="noopener noreferrer"
-                                data-ms="Tourism Manjung - Artikel Pekan Beruas: Sejarah dan Warisan"
-                                data-en="Tourism Manjung - Article: Beruas Town - History and Heritage">
-                                Tourism Manjung - Artikel Pekan Beruas: Sejarah dan Warisan
+                                rel="noopener noreferrer" data-ms="Tourism Manjung – Pekan Beruas: Sejarah dan Warisan"
+                                data-en="Tourism Manjung – Beruas Town: History and Heritage">
+                                Tourism Manjung – Pekan Beruas: Sejarah dan Warisan
                             </a>
                         </li>
                     </ul>
@@ -249,22 +222,16 @@
             </div>
         </section>
 
-        <!-- TIMELINE AKTIVITI & PROGRAM (SEKSYEN BARU DI BAWAH SEJARAH) -->
         <section class="section section-alt" id="aktiviti">
             <div class="container">
                 <div class="section-header">
                     <p class="eyebrow" data-ms="Kalendar Komuniti" data-en="Community Calendar">Kalendar Komuniti</p>
-                    <h2 data-ms="Aktiviti &amp; Program Pekan Beruas" data-en="Events &amp; Programs Timeline">Aktiviti
-                        &amp; Program Pekan Beruas</h2>
-                    <p data-ms="Sorotan program kemasyarakatan, sukan komuniti, dan pesta keraian tempatan mengikut garis masa."
-                        data-en="A chronological timeline of community sports events, vibrant food fiestas, and social wellness programs.">
-                        Sorotan program kemasyarakatan, sukan komuniti, dan pesta keraian tempatan mengikut garis masa.
-                    </p>
+                    <h2 data-ms="Aktiviti &amp; Program Pekan Beruas" data-en="Events &amp; Programs Timeline">
+                        Aktiviti &amp; Program Pekan Beruas
+                    </h2>
                 </div>
 
                 <div class="timeline-wrapper">
-
-                    <!-- Timeline 1: 12 Disember 2026 (Latest) -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content">
@@ -272,24 +239,18 @@
                                 <span class="timeline-badge" data-ms="12 Disember 2026" data-en="12 December 2026">12
                                     Disember 2026</span>
                                 <h3 data-ms="Kejohanan Bola Sepak Piala YB Datuk Azman Noh"
-                                    data-en="YB Datuk Azman Noh Cup Football Tournament">Kejohanan Bola Sepak Piala YB
-                                    Datuk
-                                    Azman Noh</h3>
+                                    data-en="YB Datuk Azman Noh Cup Football Tournament">
+                                    Kejohanan Bola Sepak Piala YB Datuk Azman Noh
+                                </h3>
                                 <div class="timeline-meta">
-                                    <div class="timeline-meta-item">
-                                        <span class="icon">📍</span>
-                                        <span>Padang Beruas</span>
-                                    </div>
-                                    <div class="timeline-meta-item">
-                                        <span class="icon">⏰</span>
-                                        <span>8:00 AM</span>
-                                    </div>
+                                    <span>Padang Beruas</span>
+                                    <span>&middot;</span>
+                                    <span>8:00 AM</span>
                                 </div>
                                 <p data-ms="Pertandingan bola sepak tahunan piala pusingan yang mengumpulkan bakat muda dan kelab sukan komuniti sekitar Beruas."
                                     data-en="Annual community football championship gathering youth teams and local football talents from across Beruas.">
                                     Pertandingan bola sepak tahunan piala pusingan yang mengumpulkan bakat muda dan
-                                    kelab
-                                    sukan komuniti sekitar Beruas.
+                                    kelab sukan komuniti sekitar Beruas.
                                 </p>
                             </div>
                             <div class="timeline-media">
@@ -299,7 +260,6 @@
                         </div>
                     </div>
 
-                    <!-- Timeline 2: 30 Okt – 03 Nov 2026 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content">
@@ -308,14 +268,9 @@
                                     data-en="30 Oct – 03 Nov 2026">30 Okt – 03 Nov 2026</span>
                                 <h3 data-ms="Revival Food Fiesta" data-en="Revival Food Fiesta">Revival Food Fiesta</h3>
                                 <div class="timeline-meta">
-                                    <div class="timeline-meta-item">
-                                        <span class="icon">📍</span>
-                                        <span>Padang Beruas</span>
-                                    </div>
-                                    <div class="timeline-meta-item">
-                                        <span class="icon">⏰</span>
-                                        <span>12:00 PM – 12:00 AM</span>
-                                    </div>
+                                    <span>Padang Beruas</span>
+                                    <span>&middot;</span>
+                                    <span>12:00 PM – 12:00 AM</span>
                                 </div>
                                 <p data-ms="Fiesta kulinari bertema kebangkitan selera tempatan menampilkan pelbagai menu tular, aktiviti pentas, dan gerai jualan komuniti."
                                     data-en="A five-day gastronomic fiesta featuring trending delicacies, stage entertainment, and community merchandise booths.">
@@ -329,7 +284,6 @@
                         </div>
                     </div>
 
-                    <!-- Timeline 3: 6 September 2026 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content">
@@ -339,14 +293,9 @@
                                 <h3 data-ms="Fun Run Merdeka 2026" data-en="Merdeka Fun Run 2026">Fun Run Merdeka 2026
                                 </h3>
                                 <div class="timeline-meta">
-                                    <div class="timeline-meta-item">
-                                        <span class="icon">📍</span>
-                                        <span>Padang Beruas</span>
-                                    </div>
-                                    <div class="timeline-meta-item">
-                                        <span class="icon">⏰</span>
-                                        <span>7:00 AM</span>
-                                    </div>
+                                    <span>Padang Beruas</span>
+                                    <span>&middot;</span>
+                                    <span>7:00 AM</span>
                                 </div>
                                 <p data-ms="Larian santai komuniti sempena bulan kemerdekaan bagi memupuk gaya hidup sihat dan perpaduan penduduk pelbagai lapisan usia."
                                     data-en="A lively community run in conjunction with National Month, promoting healthy living and unity across all age groups.">
@@ -360,33 +309,72 @@
                         </div>
                     </div>
                 </div>
+            </div>
         </section>
 
-        <!-- HUBUNGI KAMI -->
         <section class="section" id="hubungi-kami">
             <div class="container">
-                <div class="contact-box">
-                    <p class="eyebrow" data-ms="Maklum Balas &amp; Sumbangan" data-en="Feedback &amp; Inquiries">Maklum
-                        Balas &amp; Sumbangan</p>
-                    <h2 data-ms="Hubungi Kami" data-en="Contact Us">Hubungi Kami</h2>
-                    <p data-ms="Ada maklumat sejarah tambahan, pembetulan fakta, atau cadangan untuk portal komuniti Beruas ini?"
-                        data-en="Have additional historical insights, corrections, or suggestions for the Beruas community portal?">
-                        Ada maklumat sejarah tambahan, pembetulan fakta, atau cadangan untuk portal komuniti Beruas ini?
-                    </p>
-                    <a href="mailto:ainanadirah.work@gmail.com" class="btn" data-ms="E-mel" data-en="Email">E-mel</a>
-                    <a href="https://wa.me/60133964530" target="_blank" class="btn">WhatsApp</a>
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <p class="eyebrow" data-ms="Maklum Balas &amp; Sumbangan" data-en="Feedback &amp; Inquiries">
+                            Maklum Balas &amp; Sumbangan
+                        </p>
+                        <h2 data-ms="Hubungi Kami" data-en="Contact Us">Hubungi Kami</h2>
+                        <p data-ms="Ada maklumat sejarah tambahan, pembetulan fakta, atau cadangan untuk portal komuniti Beruas ini? Isi borang di sebelah atau hubungi terus melalui e-mel dan WhatsApp."
+                            data-en="Have additional historical insights, corrections, or suggestions for the Beruas community portal? Fill out the form or reach out directly via email and WhatsApp.">
+                            Ada maklumat sejarah tambahan, pembetulan fakta, atau cadangan untuk portal komuniti Beruas
+                            ini?
+                            Isi borang di sebelah atau hubungi terus melalui e-mel dan WhatsApp.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <span class="detail-label" data-ms="E-mel" data-en="Email">E-mel</span>
+                                <a href="mailto:ainanadirah.work@gmail.com">ainanadirah.work@gmail.com</a>
+                            </div>
+                            <div class="contact-detail-item">
+                                <span class="detail-label">WhatsApp</span>
+                                <a href="https://wa.me/60133964530" target="_blank" rel="noopener noreferrer">013-396
+                                    4530</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contact-name" data-ms="Nama" data-en="Name">Nama</label>
+                            <input type="text" id="contact-name" name="name" required autocomplete="name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email" data-ms="E-mel" data-en="Email">E-mel</label>
+                            <input type="email" id="contact-email" name="email" required autocomplete="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject" data-ms="Subjek" data-en="Subject">Subjek</label>
+                            <input type="text" id="contact-subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message" data-ms="Mesej" data-en="Message">Mesej</label>
+                            <textarea id="contact-message" name="message" rows="4" required></textarea>
+                        </div>
+
+                        <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary" data-ms="Hantar" data-en="Send">
+                                Hantar
+                            </button>
+                        </div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p data-ms="&copy; 2026 Panduan Komuniti &amp; Warisan Beruas, Perak."
-                data-en="&copy; 2026 Beruas Community &amp; Heritage Guide, Perak.">&copy; 2026 Panduan Komuniti &amp;
-                Warisan Beruas, Perak.</p>
-        </div>
-    </footer>
+    <div id="footer-placeholder"></div>
 
     <script src="script.js"></script>
 </body>

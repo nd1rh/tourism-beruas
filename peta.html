@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Peta interaktif semua lokasi menarik, makanan, penginapan dan kemudahan di Beruas, Perak.">
+    <title>Beruas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="section map-page-section">
+            <div class="container">
+                <div class="page-header">
+                    <p class="eyebrow" data-ms="Direktori Interaktif" data-en="Interactive Directory">Direktori
+                        Interaktif</p>
+                    <h2 data-ms="Peta Lokasi Beruas" data-en="Beruas Location Map">Peta Lokasi Beruas</h2>
+                    <p data-ms="Cari tempat menarik, makanan, penginapan, dan kemudahan awam di sekitar Beruas dalam satu peta."
+                        data-en="Find attractions, food, accommodations, and public facilities around Beruas in one map.">
+                        Cari tempat menarik, makanan, penginapan, dan kemudahan awam di sekitar Beruas dalam satu peta.
+                    </p>
+                </div>
+
+                <div class="map-controls">
+                    <div class="search-box">
+                        <input type="search" id="map-search" placeholder="Cari nama lokasi atau alamat..."
+                            aria-label="Cari lokasi">
+                    </div>
+
+                    <div class="filter-pills" role="group" aria-label="Tapis mengikut kategori">
+                        <button class="filter-btn active" data-category="all" type="button" data-ms="Semua"
+                            data-en="All">Semua</button>
+                        <button class="filter-btn" data-category="tempat-menarik" type="button" data-ms="Tempat Menarik"
+                            data-en="Attractions">Tempat Menarik</button>
+                        <button class="filter-btn" data-category="makanan" type="button" data-ms="Makanan"
+                            data-en="Food">Makanan</button>
+                        <button class="filter-btn" data-category="penginapan" type="button" data-ms="Penginapan"
+                            data-en="Accommodations">Penginapan</button>
+                        <button class="filter-btn" data-category="kemudahan" type="button" data-ms="Kemudahan"
+                            data-en="Facilities">Kemudahan</button>
+                    </div>
+                </div>
+
+                <div class="map-workspace">
+                    <aside class="map-sidebar" aria-label="Senarai Lokasi">
+                        <div class="sidebar-count" id="location-count"></div>
+                        <ul class="location-list" id="location-list"></ul>
+                    </aside>
+
+                    <div class="map-container-wrap">
+                        <div id="beruas-main-map" aria-label="Peta Interaktif Beruas"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
