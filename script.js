@@ -140,38 +140,282 @@ const categoryMeta = {
 
 const allLocations = [
     // Tempat Menarik
-    { category: "tempat-menarik", name: "Muzium Beruas", lat: 4.5013, lng: 100.7802, address: "Jalan Besar, 32700 Beruas", url: "https://maps.app.goo.gl/L5HXkYYhL6Tja1xC7" },
-    { category: "tempat-menarik", name: "Air Terjun Ulu Licin", lat: 4.5261, lng: 100.7817, address: "Air Terjun Ulu Licin, Beruas", url: "https://maps.app.goo.gl/ZAHN2T4CryUhqT9U9" },
-    { category: "tempat-menarik", name: "Beruas Street Art (Mural Walk)", lat: 4.5013, lng: 100.7817, address: "Lorong Inderawati, Beruas", url: "https://maps.app.goo.gl/c3bk4r4K4oqqKz2h6" },
-    { category: "tempat-menarik", name: "Dataran Gangga Negara", lat: 4.5013, lng: 100.7813, address: "32700 Beruas, Perak", url: "https://maps.app.goo.gl/EmXU45PJV5L5dxD19" },
-    { category: "tempat-menarik", name: "Dataran Beruas", lat: 4.5018, lng: 100.7806, address: "32700 Beruas, Perak", url: "https://maps.app.goo.gl/pQN5LhmkfCSDPrcD6" },
+    {
+        category: "tempat-menarik",
+        name: "Muzium Beruas",
+        lat: 4.5013,
+        lng: 100.7802,
+        address: "Jalan Besar, 32700 Beruas",
+        phone: "05-674 0160",
+        hours: "Isnin - Ahad: 10:00 pagi - 5:00 petang (Jumaat: 10:00 pagi - 12:15 tengahari, 2:45 petang - 5:00 petang)",
+        url: "https://maps.app.goo.gl/L5HXkYYhL6Tja1xC7",
+        image: "images/muziumberuas.jpg"
+    },
+    {
+        category: "tempat-menarik",
+        name: "Air Terjun Ulu Licin",
+        lat: 4.5261,
+        lng: 100.7817,
+        address: "Air Terjun Ulu Licin, Beruas",
+        phone: "012-545 6488",
+        url: "https://maps.app.goo.gl/ZAHN2T4CryUhqT9U9",
+        image: "images/ululicin.jpg"
+    },
+    {
+        category: "tempat-menarik",
+        name: "Beruas Street Art (Mural Walk)",
+        lat: 4.5013,
+        lng: 100.7817,
+        address: "Lorong Inderawati, Beruas",
+        url: "https://maps.app.goo.gl/c3bk4r4K4oqqKz2h6",
+        image: "images/mural.jpg"
+    },
+    {
+        category: "tempat-menarik",
+        name: "Dataran Gangga Negara",
+        lat: 4.5013,
+        lng: 100.7813,
+        address: "32700 Beruas, Perak",
+        url: "https://maps.app.goo.gl/EmXU45PJV5L5dxD19",
+        image: "images/gangganegara.jpg"
+    },
+    {
+        category: "tempat-menarik",
+        name: "Dataran Beruas",
+        lat: 4.5018,
+        lng: 100.7806,
+        address: "32700 Beruas, Perak",
+        url: "https://maps.app.goo.gl/pQN5LhmkfCSDPrcD6",
+        image: "images/dataranberuas.jpg"
+    },
 
     // Makanan
-    { category: "makanan", name: "Rumah Makan Opah Zah Beruas", lat: 4.5014901, lng: 100.7847246, address: "Belakang Masjid As Saadah, Jalan Kg Tersusun", url: "https://www.google.com/maps/place/Rumah+Makan+Opah+Zah+Beruas/@4.5014901,100.7847246,17z" },
-    { category: "makanan", name: "Leybor Kitchen", lat: 4.5018093, lng: 100.7804817, address: "Dataran Beruas, Jalan Pejabat Penghulu", url: "https://www.google.com/maps/place/Leybor+Kitchen/@4.5018093,100.7804817,17z" },
-    { category: "makanan", name: "Kedai Abg Mee & Burger Kampung", lat: 4.5036784, lng: 100.7422933, address: "Kampung Che Putih, Jalan Taiping", url: "https://www.google.com/maps/place/Kedai+Abg+Mee+Kg+Che+Puteh+%26+Burger+Kampung/@4.5036784,100.7422933,17z" },
-    { category: "makanan", name: "Kedai Makan Makteh Siah", lat: 4.4926147, lng: 100.7922940, address: "Lot 7991 Kg Paya Takung", url: "https://www.google.com/maps/place/Kedai+Makan+Makteh+Siah/@4.4926147,100.792294,17z" },
-    { category: "makanan", name: "Restoran Asam Pedas (Che Puan Odah)", lat: 4.5007229, lng: 100.7806834, address: "No 14, Jalan Besar, Beruas", url: "https://www.google.com/maps/place/Restoran+Asam+Pedas+(Che+Puan+Odah+Legacy)/@4.5007229,100.7806834,17z" },
-    { category: "makanan", name: "ADAM BURGER Beruas", lat: 4.4990659, lng: 100.7880091, address: "3, Jalan Parit, Beruas", url: "https://www.google.com/maps/place/ADAM+BURGER+Beruas/@4.4990659,100.7880091,17z" },
-    { category: "makanan", name: "Tekak Haus by Shazam Desserts", lat: 4.5023892, lng: 100.7805893, address: "No 3, Jalan Kg Kilang", url: "https://www.google.com/maps/place/Tekak+Haus+by+Shazam+Desserts/@4.5023892,100.7805893,17z" },
-    { category: "makanan", name: "NZ Kopitiam", lat: 4.5023672, lng: 100.7805866, address: "3, Laluan Anggerik 1, Beruas", url: "https://www.google.com/maps/place/NZ+Kopitiam/@4.5023672,100.7805866,17z" },
-    { category: "makanan", name: "Warung Zarinah Nasi Lemak Berlauk", lat: 4.5023006, lng: 100.7806020, address: "No 1, Gerai, Jalan Kampung Kilang", url: "https://www.google.com/maps/place/Warung+Zarinah+Nasi+Lemak+Berlauk/@4.5023006,100.780602,17z" },
-    { category: "makanan", name: "Jee Mart Café", lat: 4.4998, lng: 100.7855, address: "Lot 2241, Jalan Parit, Beruas", url: "https://maps.app.goo.gl/Lu4ZcEw2bcbqFTEg8" },
+    {
+        category: "makanan",
+        name: "Rumah Makan Opah Zah Beruas",
+        lat: 4.5014901,
+        lng: 100.7847246,
+        address: "Belakang Masjid As Saadah, Jalan Kg Tersusun",
+        phone: "012-541 3025",
+        hours: "11:00 am - 6:30 pm (Isnin - Sabtu)",
+        url: "https://www.google.com/maps/place/Rumah+Makan+Opah+Zah+Beruas/@4.5014901,100.7847246,17z",
+        image: "images/opahzah.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Leybor Kitchen",
+        lat: 4.5018093,
+        lng: 100.7804817,
+        address: "Dataran Beruas, Jalan Pejabat Penghulu",
+        phone: "017-507 8250",
+        hours: "6:00 pm - 10:15 pm (Setiap Hari)",
+        url: "https://www.google.com/maps/place/Leybor+Kitchen/@4.5018093,100.7804817,17z",
+        image: "images/leybor-kitchen.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Kedai Abg Mee & Burger Kampung",
+        lat: 4.5036784,
+        lng: 100.7422933,
+        address: "Kampung Che Putih, Jalan Taiping",
+        phone: "013-515 6149",
+        hours: "9:00 am - 12:00 am (Isnin - Sabtu)",
+        url: "https://www.google.com/maps/place/Kedai+Abg+Mee+Kg+Che+Puteh+%26+Burger+Kampung/@4.5036784,100.7422933,17z",
+        image: "images/burgerkampung.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Kedai Makan Makteh Siah",
+        lat: 4.4926147,
+        lng: 100.7922940,
+        address: "Lot 7991 Kg Paya Takung",
+        phone: "013-501 3804",
+        hours: "7:00 am - 3:00 pm (Setiap Hari)",
+        url: "https://www.google.com/maps/place/Kedai+Makan+Makteh+Siah/@4.4926147,100.792294,17z",
+        image: "images/maktehsiah.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Restoran Asam Pedas (Che Puan Odah)",
+        lat: 4.5007229,
+        lng: 100.7806834,
+        address: "No 14, Jalan Besar, Beruas",
+        phone: "017-324 8116",
+        hours: "12:00 pm - 11:30 pm (Setiap Hari)",
+        url: "https://www.google.com/maps/place/Restoran+Asam+Pedas+(Che+Puan+Odah+Legacy)/@4.5007229,100.7806834,17z",
+        image: "images/asampedas.jpg"
+    },
+    {
+        category: "makanan",
+        name: "ADAM BURGER Beruas",
+        lat: 4.4990659,
+        lng: 100.7880091,
+        address: "3, Jalan Parit, Beruas",
+        phone: "019-515 7537",
+        hours: "5:00 pm - 11:00 pm (Setiap Hari)",
+        url: "https://www.google.com/maps/place/ADAM+BURGER+Beruas/@4.4990659,100.7880091,17z",
+        image: "images/adamburger.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Tekak Haus by Shazam Desserts",
+        lat: 4.5023892,
+        lng: 100.7805893,
+        address: "No 3, Jalan Kg Kilang",
+        phone: "016-611 8580",
+        hours: "10:00 am - 5:00 pm (Selasa - Ahad)",
+        url: "https://www.google.com/maps/place/Tekak+Haus+by+Shazam+Desserts/@4.5023892,100.7805893,17z",
+        image: "images/tekakhaus.jpg"
+    },
+    {
+        category: "makanan",
+        name: "NZ Kopitiam",
+        lat: 4.5023672,
+        lng: 100.7805866,
+        address: "3, Laluan Anggerik 1, Beruas",
+        phone: "010-281 0919",
+        hours: "3:00 pm - 10:00 pm (Setiap Hari)",
+        url: "https://www.google.com/maps/place/NZ+Kopitiam/@4.5023672,100.7805866,17z",
+        image: "images/nzkopitiam.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Warung Zarinah Nasi Lemak Berlauk",
+        lat: 4.5023006,
+        lng: 100.7806020,
+        address: "No 1, Gerai, Jalan Kampung Kilang",
+        phone: "011-7249 8957",
+        hours: "5:00 pm - 12:00 am (Khamis - Selasa)",
+        url: "https://www.google.com/maps/place/Warung+Zarinah+Nasi+Lemak+Berlauk/@4.5023006,100.780602,17z",
+        image: "images/warungzarinah.jpg"
+    },
+    {
+        category: "makanan",
+        name: "Jee Mart Café",
+        lat: 4.4998,
+        lng: 100.7855,
+        address: "Lot 2241, Jalan Parit, Beruas",
+        phone: "010-252 6878",
+        hours: "10:00 am - 10:00 pm (Setiap Hari)",
+        url: "https://maps.app.goo.gl/Lu4ZcEw2bcbqFTEg8",
+        image: "images/jeemart.jpg"
+    },
 
     // Penginapan
-    { category: "penginapan", name: "Homestay JZ", lat: 4.4985, lng: 100.7790, address: "Kampung Kota, 32700 Beruas", url: "https://maps.app.goo.gl/o4BCi4isrQGJZmsX8" },
-    { category: "penginapan", name: "Homestay D'Kebun Bruas", lat: 4.5060, lng: 100.7680, address: "Jalan Taiping, Kampung Changkat", url: "https://maps.app.goo.gl/K3ADUAHkvmARfgfp9" },
-    { category: "penginapan", name: "Homestay Pehuma @ Beruas", lat: 4.5243, lng: 100.8536, address: "Ladang KOOP Pehuma, Kg Buruk Bakul", url: "https://maps.app.goo.gl/a3bkr1dhUj5vMwpA6" },
-    { category: "penginapan", name: "Roomstay Masjid As-Saadah", lat: 4.5018, lng: 100.7842, address: "Masjid As-Saadah, Beruas", url: "https://maps.app.goo.gl/9zPLx5TFhFCoj7Qr9" },
+    {
+        category: "penginapan",
+        name: "Homestay JZ",
+        lat: 4.4985,
+        lng: 100.7790,
+        address: "Kampung Kota, 32700 Beruas",
+        phone: "019-418 2006",
+        url: "https://maps.app.goo.gl/o4BCi4isrQGJZmsX8",
+        image: "images/homestayjz.jpg"
+    },
+    {
+        category: "penginapan",
+        name: "Homestay D'Kebun Bruas",
+        lat: 4.5060,
+        lng: 100.7680,
+        address: "Jalan Taiping, Kampung Changkat",
+        phone: "012-284 5051",
+        url: "https://maps.app.goo.gl/K3ADUAHkvmARfgfp9",
+        image: "images/homestaydkebun.jpg"
+    },
+    {
+        category: "penginapan",
+        name: "Homestay Pehuma @ Beruas",
+        lat: 4.5243,
+        lng: 100.8536,
+        address: "Ladang KOOP Pehuma, Kg Buruk Bakul",
+        phone: "010-973 0454",
+        url: "https://maps.app.goo.gl/a3bkr1dhUj5vMwpA6",
+        image: "images/homestaypehuma.jpg"
+    },
+    {
+        category: "penginapan",
+        name: "Roomstay Masjid As-Saadah",
+        lat: 4.5018,
+        lng: 100.7842,
+        address: "Masjid As-Saadah, Beruas",
+        phone: "012-452 5915",
+        url: "https://maps.app.goo.gl/9zPLx5TFhFCoj7Qr9",
+        image: "images/roomstay.jpg"
+    },
 
     // Kemudahan
-    { category: "kemudahan", name: "Pasar Awam Beruas", lat: 4.5017, lng: 100.7807, address: "32700 Beruas, Perak", url: "https://maps.app.goo.gl/4FoWAAcTFhkWueaz6" },
-    { category: "kemudahan", name: "Stesen Minyak Shell", lat: 4.5005, lng: 100.7818, address: "Jalan Besar 42, Beruas", url: "https://maps.app.goo.gl/YB9ZiZJJDwJVcgDX7" },
-    { category: "kemudahan", name: "Stesen Minyak FIVE", lat: 4.5004, lng: 100.7831, address: "32700 Beruas, Perak", url: "https://maps.app.goo.gl/LHj5RSMgutinTQNRA" },
-    { category: "kemudahan", name: "ATM BSN Beruas", lat: 4.5006, lng: 100.7824, address: "55, Jalan Besar, Beruas", url: "https://maps.app.goo.gl/ZQVzGtaixR11yvqf9" },
-    { category: "kemudahan", name: "Klinik Kesihatan Beruas", lat: 4.4976, lng: 100.7890, address: "Jalan Besar Bruas Manjung", url: "https://maps.app.goo.gl/fdHk1XRg82EVerRG6" },
-    { category: "kemudahan", name: "Masjid As-Saadah", lat: 4.5006, lng: 100.7842, address: "32700 Beruas, Perak", url: "https://maps.app.goo.gl/9zPLx5TFhFCoj7Qr9" },
-    { category: "kemudahan", name: "Masjid Al Qadim (Masjid Lama)", lat: 4.4959, lng: 100.7904, address: "32700 Beruas, Perak", url: "https://maps.app.goo.gl/66MCPKuJsNjhWR2L9" }
+    {
+        category: "kemudahan",
+        name: "Pasar Awam Beruas",
+        lat: 4.5017,
+        lng: 100.7807,
+        address: "32700 Beruas, Perak",
+        hours: "Pasar Pagi - Setiap Hari & Pasar Malam - Rabu",
+        url: "https://maps.app.goo.gl/4FoWAAcTFhkWueaz6",
+        image: "images/pasarawam.jpg"
+    },
+    {
+        category: "kemudahan",
+        name: "Stesen Minyak Shell",
+        lat: 4.5005,
+        lng: 100.7818,
+        address: "Jalan Besar 42, Beruas",
+        phone: "05-674 0116",
+        hours: "6:30 am - 10:00 pm (Setiap Hari)",
+        url: "https://maps.app.goo.gl/YB9ZiZJJDwJVcgDX7",
+        image: "images/shellberuas.jpg"
+    },
+    {
+        category: "kemudahan",
+        name: "Stesen Minyak FIVE",
+        lat: 4.5004,
+        lng: 100.7831,
+        address: "32700 Beruas, Perak",
+        hours: "7:00 am - 9:00 pm (Setiap Hari)",
+        url: "https://maps.app.goo.gl/LHj5RSMgutinTQNRA",
+        image: "images/fiveberuas.jpg"
+    },
+    {
+        category: "kemudahan",
+        name: "ATM BSN Beruas",
+        lat: 4.5006,
+        lng: 100.7824,
+        address: "55, Jalan Besar, Beruas",
+        phone: "05-674 9860",
+        url: "https://maps.app.goo.gl/ZQVzGtaixR11yvqf9",
+        image: "images/atmberuas.jpg"
+    },
+    {
+        category: "kemudahan",
+        name: "Klinik Kesihatan Beruas",
+        lat: 4.4976,
+        lng: 100.7890,
+        address: "Jalan Besar Bruas Manjung",
+        phone: "05-674 9333",
+        hours: "Isnin - Jumaat: 8:00 am - 1:00 pm, 2:00 pm - 5:00 pm & Sabtu - Ahad: 8:00 am - 12:00 pm",
+        url: "https://maps.app.goo.gl/fdHk1XRg82EVerRG6",
+        image: "images/klinikberuas.jpg"
+    },
+    {
+        category: "kemudahan",
+        name: "Masjid As-Saadah",
+        lat: 4.5006,
+        lng: 100.7842,
+        address: "32700 Beruas, Perak",
+        phone: "03-8886 4000",
+        url: "https://maps.app.goo.gl/9zPLx5TFhFCoj7Qr9",
+        image: "images/masjidsaadah.jpg"
+    },
+    {
+        category: "kemudahan",
+        name: "Masjid Al Qadim (Masjid Lama)",
+        lat: 4.4959,
+        lng: 100.7904,
+        address: "32700 Beruas, Perak",
+        phone: "05-348 6121",
+        url: "https://maps.app.goo.gl/66MCPKuJsNjhWR2L9",
+        image: "images/masjidqadim.jpg"
+    }
 ];
 
 let mainMap = null;
@@ -241,6 +485,17 @@ function renderMapLocations() {
     filtered.forEach(place => {
         const meta = categoryMeta[place.category];
         const catLabel = lang === "en" ? meta.en : meta.ms;
+        const imageHtml = place.image
+            ? `<img class="map-popup-img" src="${place.image}" alt="${place.name}" onerror="this.style.display='none'">`
+            : "";
+
+        const phoneHtml = place.phone
+            ? `<div class="map-popup-meta">📞 <a href="tel:${place.phone.replace(/[^0-9+]/g, "")}">${place.phone}</a></div>`
+            : "";
+
+        const hoursHtml = place.hours
+            ? `<div class="map-popup-meta">🕒 ${place.hours}</div>`
+            : "";
 
         const marker = L.circleMarker([place.lat, place.lng], {
             radius: 8,
@@ -252,11 +507,14 @@ function renderMapLocations() {
         }).addTo(markerLayer);
 
         marker.bindPopup(`
+            ${imageHtml}
             <div style="margin-bottom:4px;">
                 <span class="cat-tag" style="background:${meta.color};">${catLabel}</span>
             </div>
             <div class="map-popup-title">${place.name}</div>
             <div class="map-popup-address">${place.address}</div>
+            ${phoneHtml}
+            ${hoursHtml}
             <a class="map-popup-link" href="${place.url}" target="_blank" rel="noopener noreferrer">${btnLabel}</a>
         `);
 
@@ -268,6 +526,8 @@ function renderMapLocations() {
             li.innerHTML = `
                 <div class="location-item-title">${place.name}</div>
                 <div class="location-item-addr">${place.address}</div>
+                ${place.phone ? `<div class="location-item-meta">📞 ${place.phone}</div>` : ""}
+                ${place.hours ? `<div class="location-item-meta">🕒 ${place.hours}</div>` : ""}
                 <span class="cat-tag" style="background:${meta.color};">${catLabel}</span>
             `;
             li.addEventListener("click", () => {

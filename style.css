@@ -648,7 +648,15 @@ p {
 .leaflet-popup-content {
     font-family: "Inter", sans-serif;
     line-height: 1.5;
-    min-width: 190px;
+    min-width: 220px;
+}
+
+.map-popup-img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    margin-bottom: 8px;
 }
 
 .map-popup-title {
@@ -676,6 +684,23 @@ p {
 
 .map-popup-link:hover {
     background: var(--primary-hover);
+}
+
+.map-popup-meta,
+.location-item-meta {
+    font-size: 0.82rem;
+    color: #4b5563;
+    margin-top: 3px;
+    line-height: 1.35;
+}
+
+.map-popup-meta a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.map-popup-meta a:hover {
+    text-decoration: underline;
 }
 
 /* FOOTER */
